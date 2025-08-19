@@ -1,3 +1,5 @@
 ## Hi there 👋
 
-My Name is Ehteshaam. I am a first year Waterloo CS BBA Dual Degree Student looking for Summer 2026 Internships. 
+My name is Ehteshaam, and I'm a first-year student in the **Waterloo Computer Science and Business Administration (CS/BBA) Dual Degree** program.
+
+I am seeking a **Summer 2026 internship**. 
